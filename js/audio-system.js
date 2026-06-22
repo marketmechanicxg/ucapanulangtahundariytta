@@ -15,7 +15,7 @@ const playlist = [
   {
     id:        'song1',
     title:     'Masa ini, Nanti dan Masa Indah Lainnya',
-    artist:    Nuca',
+    artist:    'Nuca',
     file:      'music/song1.mp3',
     cover:     'assets/music-cover/song1.jpeg',
     startTime: 0,       // seconds — where playback begins
